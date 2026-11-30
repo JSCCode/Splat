@@ -1,0 +1,46 @@
+# Pastas geradas pela Unity (cada um gera a sua ao abrir o projeto)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build WebGL / Android
+*.apk
+*.aab
+*.unitypackage
+
+# Arquivos de IDE gerados automaticamente
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Compactados (o projeto vai solto no repositório)
+*.7z
+*.zip
+*.rar
