@@ -10,6 +10,8 @@ public class GerenciadorFase : MonoBehaviour
 {
     [Header("Fase")]
     public string nomeDaFase = "Fase";
+    [Tooltip("Frase curta mostrada no começo da fase (o que ela ensina).")]
+    [TextArea] public string dica = "";
     [Tooltip("Tempo de referência da fase, em segundos. Terminar antes dá bônus.")]
     public float tempoPar = 60f;
     [Tooltip("Movimentos de referência. Usar menos dá bônus.")]
@@ -47,10 +49,12 @@ public class GerenciadorFase : MonoBehaviour
 
         hud = GetComponent<HudPartida>();
         if (hud == null) hud = gameObject.AddComponent<HudPartida>();
-        hud.Construir();
+        hud.Construir(nomeDaFase, dica);
         hud.AoPausar = AlternarPause;
         hud.AoContinuar = AlternarPause;
         hud.AoRecomecar = Recomecar;
+        hud.AoIrParaMenu = IrParaMenu;
+        hud.AoTentarRankingDeNovo = EnviarAoRanking;
     }
 
     private void OnEnable()
@@ -112,7 +116,7 @@ public class GerenciadorFase : MonoBehaviour
     {
         if (Encerrada) return;
         Partida.GanharVida();
-        hud.MostrarMensagem("+1 vida!", 1.2f);
+        hud.MostrarMensagem("+1 vida!", $"Agora você tem {Partida.Vidas} vidas", 1.4f);
     }
 
     // ---------- Fim da fase ----------
@@ -129,7 +133,7 @@ public class GerenciadorFase : MonoBehaviour
 
         if (!string.IsNullOrEmpty(proximaCena))
         {
-            hud.MostrarMensagem($"{nomeDaFase} concluída!\n+{pontosFase} pontos", 1.8f);
+            hud.MostrarMensagem($"{nomeDaFase} concluída!", $"+{pontosFase} pontos", 1.6f);
             StartCoroutine(CarregarAposAtraso(proximaCena, 1.8f));
         }
         else
@@ -155,6 +159,22 @@ public class GerenciadorFase : MonoBehaviour
         Partida.Terminar(venceu);
         Time.timeScale = 0f;
         hud.MostrarFim(venceu, Partida.Pontuacao, detalhe);
+        EnviarAoRanking();
+    }
+
+    /// <summary>Envia a pontuação final ao ranking online e mostra o Top 10.</summary>
+    private async void EnviarAoRanking()
+    {
+        hud.MostrarRankingCarregando();
+        try
+        {
+            var resultado = await ServicoRanking.EnviarPontuacao(Partida.Pontuacao);
+            if (this != null) hud.MostrarRanking(resultado);
+        }
+        catch (System.Exception e)
+        {
+            if (this != null) hud.MostrarErroRanking(ServicoRanking.ExplicarErro(e));
+        }
     }
 
     private void TravarGosma()
@@ -167,7 +187,7 @@ public class GerenciadorFase : MonoBehaviour
     private IEnumerator CarregarAposAtraso(string cena, float atraso)
     {
         yield return new WaitForSeconds(atraso);
-        SceneManager.LoadScene(cena);
+        Transicao.Carregar(cena);
     }
 
     // ---------- Pause e reinício ----------
@@ -180,11 +200,20 @@ public class GerenciadorFase : MonoBehaviour
         hud.MostrarPause(Pausado);
     }
 
+    public const string CenaDoMenu = "MenuPrincipal";
+
+    public void IrParaMenu()
+    {
+        Time.timeScale = 1f;
+        if (Application.CanStreamedLevelBeLoaded(CenaDoMenu)) Transicao.Carregar(CenaDoMenu);
+        else Recomecar(); // menu ainda não criado
+    }
+
     public void Recomecar()
     {
         Partida.Iniciar();
         Time.timeScale = 1f;
         string cena = string.IsNullOrEmpty(cenaInicial) ? SceneManager.GetActiveScene().name : cenaInicial;
-        SceneManager.LoadScene(cena);
+        Transicao.Carregar(cena);
     }
 }

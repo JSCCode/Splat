@@ -47,7 +47,16 @@ public class Superficie : MonoBehaviour
         }
     }
 
-    private void Awake() => AplicarCor();
+    private void Awake()
+    {
+        AplicarCor();
+        if (aplicarCorAutomatica && GetComponent<SpriteRenderer>() != null)
+        {
+            var visual = GetComponent<VisualSuperficie>();
+            if (visual == null) visual = gameObject.AddComponent<VisualSuperficie>();
+            visual.Aplicar(tipo, CorDo(tipo));
+        }
+    }
     private void OnValidate() => AplicarCor();
 
     private void AplicarCor()

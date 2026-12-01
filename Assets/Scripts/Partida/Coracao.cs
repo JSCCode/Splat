@@ -23,10 +23,18 @@ public class Coracao : MonoBehaviour
 
         var sr = GetComponent<SpriteRenderer>();
         if (sr == null) sr = gameObject.AddComponent<SpriteRenderer>();
-        sr.sprite = CriarSpriteCoracao();
+        sr.sprite = GeradorDeSprites.Coracao();
         sr.color = cor;
         sr.sortingOrder = 6;
         if (material != null) sr.sharedMaterial = material;
+
+        var brilho = new GameObject("Brilho").AddComponent<SpriteRenderer>();
+        brilho.transform.SetParent(transform, false);
+        brilho.transform.localScale = Vector3.one * 2.4f;
+        brilho.sprite = GeradorDeSprites.Brilho();
+        brilho.color = new Color(cor.r, cor.g, cor.b, 0.4f);
+        brilho.sortingOrder = 5;
+        if (material != null) brilho.sharedMaterial = material;
     }
 
     private void Update()
@@ -51,23 +59,5 @@ public class Coracao : MonoBehaviour
         if (GerenciadorFase.Atual != null) GerenciadorFase.Atual.ColetarCoracao();
         else Partida.GanharVida();
         Destroy(gameObject);
-    }
-
-    private static Sprite CriarSpriteCoracao()
-    {
-        const int tam = 64;
-        var tex = new Texture2D(tam, tam, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear };
-        for (int py = 0; py < tam; py++)
-        for (int px = 0; px < tam; px++)
-        {
-            // Curva implícita do coração: (x² + y² - 1)³ - x²y³ <= 0
-            float x = (px + 0.5f) / tam * 2.6f - 1.3f;
-            float y = (py + 0.5f) / tam * 2.6f - 1.4f;
-            float f = Mathf.Pow(x * x + y * y - 1f, 3f) - x * x * y * y * y;
-            float a = Mathf.Clamp01(-f * 40f + 0.5f); // borda suave
-            tex.SetPixel(px, py, new Color(1f, 1f, 1f, a));
-        }
-        tex.Apply();
-        return Sprite.Create(tex, new Rect(0, 0, tam, tam), new Vector2(0.5f, 0.5f), tam);
     }
 }

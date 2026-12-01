@@ -14,7 +14,7 @@ public class ZonaDeVento : MonoBehaviour
     [Header("Visual")]
     public int quantidadeDeRiscos = 16;
     public float velocidadeDosRiscos = 6f;
-    public Color corDosRiscos = new Color(0.75f, 0.95f, 1f, 0.45f);
+    public Color corDosRiscos = new Color(0.75f, 0.95f, 1f, 0.6f);
     [Tooltip("Material dos riscos. Vazio = material padrão de sprite.")]
     public Material material;
 

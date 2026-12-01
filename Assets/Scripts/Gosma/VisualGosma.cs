@@ -32,6 +32,10 @@ public class VisualGosma : MonoBehaviour
         escalaBase = transform.localScale;
         if (gosma == null) gosma = GetComponentInParent<Gosma>();
         if (lancador == null) lancador = GetComponentInParent<LancadorGosma>();
+
+        // Corpo com sombreado e reflexo, gerado por código.
+        var corpo = GetComponent<SpriteRenderer>();
+        if (corpo != null) corpo.sprite = GeradorDeSprites.Bola();
     }
 
     private void OnEnable()

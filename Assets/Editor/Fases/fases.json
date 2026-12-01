@@ -3,6 +3,7 @@
   "fases": [
     {
       "nome": "Fase 1",
+      "dica": "Puxe, mire e solte. Verde gruda, cinza não.",
       "ensina": "Verde gruda, cinza nao, o buraco mata.",
       "tempoPar": 25, "movimentosPar": 4,
       "chao": "", "teto": "Liso", "paredes": "Liso",
@@ -31,6 +32,7 @@
     },
     {
       "nome": "Fase 2",
+      "dica": "Vermelho é espinho: planeje o arco para passar por baixo e por cima.",
       "ensina": "Espinhos matam: planejar o arco por baixo e por cima deles.",
       "tempoPar": 35, "movimentosPar": 4,
       "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
@@ -59,6 +61,7 @@
     },
     {
       "nome": "Fase 3",
+      "dica": "Plataformas roxas levam você junto. Procure o coração!",
       "ensina": "Plataformas roxas levam a gosma junto. Coracao: caminho por baixo, perto do buraco.",
       "tempoPar": 35, "movimentosPar": 4,
       "chao": "", "teto": "Liso", "paredes": "Liso",
@@ -92,6 +95,7 @@
     },
     {
       "nome": "Fase 4",
+      "dica": "Laranja cai 2 segundos depois que você gruda. Não pare!",
       "ensina": "Laranja cai 2 s depois de grudar: nao da para parar.",
       "tempoPar": 25, "movimentosPar": 4,
       "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
@@ -120,6 +124,7 @@
     },
     {
       "nome": "Fase 5",
+      "dica": "Gelo não gruda nem freia: lance reto e deslize pelo túnel.",
       "ensina": "Gelo nao gruda e nao freia: lancar reto pelo tunel e deslizar ate a parede verde.",
       "tempoPar": 25, "movimentosPar": 3,
       "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
@@ -145,6 +150,7 @@
     },
     {
       "nome": "Fase 6",
+      "dica": "Amarelo é trampolim: caia com força para subir mais alto. Tem um coração por aqui!",
       "ensina": "Amarelo devolve a gosma: cair com forca no trampolim para subir mais alto que o pulo. Coracao: descer pela direita e voltar de elevador.",
       "tempoPar": 30, "movimentosPar": 4,
       "chao": "", "teto": "Liso", "paredes": "Liso",
@@ -176,6 +182,7 @@
     },
     {
       "nome": "Fase 7",
+      "dica": "O vento empurra você no ar: use-o para ir mais alto e mais longe.",
       "ensina": "Vento empurra a gosma em voo: subir alem do pulo e atravessar longe.",
       "tempoPar": 30, "movimentosPar": 4,
       "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
@@ -202,6 +209,7 @@
     },
     {
       "nome": "Fase 8",
+      "dica": "Espinhos que giram e sobem: espere a hora certa.",
       "ensina": "Espinhos que giram e sobem e descem: esperar a hora certa.",
       "tempoPar": 30, "movimentosPar": 4,
       "chao": "", "teto": "Liso", "paredes": "Liso",
@@ -231,6 +239,7 @@
     },
     {
       "nome": "Fase 9",
+      "dica": "Revisão: laranja, roxo e gelo juntos. E mais um coração!",
       "ensina": "Revisao: laranja, roxo e gelo juntos. Coracao: mergulho perto dos espinhos.",
       "tempoPar": 40, "movimentosPar": 6,
       "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
@@ -266,6 +275,7 @@
     },
     {
       "nome": "Fase 10",
+      "dica": "A prova final: tudo o que você aprendeu.",
       "ensina": "Final: vento, laranja no teto, barra giratoria, elevador, trampolim e gelo.",
       "tempoPar": 45, "movimentosPar": 6,
       "chao": "", "teto": "Liso", "paredes": "Liso",

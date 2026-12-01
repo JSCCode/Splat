@@ -39,6 +39,9 @@ public static class ConstrutorDeCena
         cam.clearFlags = CameraClearFlags.SolidColor;
         cam.backgroundColor = new Color(0.11f, 0.12f, 0.16f);
         camGo.transform.position = new Vector3(0f, 0f, -10f);
+        camGo.AddComponent<CameraAjuste>();   // a fase cabe em qualquer formato de tela
+
+        new GameObject("Fundo").AddComponent<FundoAnimado>().material = materialSprite;
     }
 
     public static Transform Grupo(string nome) => new GameObject(nome).transform;
@@ -96,7 +99,7 @@ public static class ConstrutorDeCena
 
         var sr = go.AddComponent<SpriteRenderer>();
         sr.sprite = quadrado;
-        sr.color = new Color(0.55f, 0.85f, 1f, 0.12f);
+        sr.color = new Color(0.55f, 0.85f, 1f, 0.06f);
         sr.sortingOrder = -1;
         if (materialSprite != null) sr.sharedMaterial = materialSprite;
 
@@ -157,6 +160,15 @@ public static class ConstrutorDeCena
         var visual = visualGo.AddComponent<VisualGosma>();
         visual.gosma = gosma;
         visual.lancador = lancador;
+
+        var olhos = gosmaGo.AddComponent<OlhosGosma>();
+        olhos.gosma = gosma;
+        olhos.lancador = lancador;
+        olhos.material = materialSprite;
+
+        var respingos = gosmaGo.AddComponent<Respingos>();
+        respingos.gosma = gosma;
+        respingos.material = materialSprite;
         return gosma;
     }
 
@@ -183,7 +195,7 @@ public static class ConstrutorDeCena
         go.AddComponent<Coracao>().material = materialSprite;
     }
 
-    public static GerenciadorFase CriarGerenciador(Gosma gosma, string nome, float tempoPar, int movimentosPar, string proximaCena, string cenaInicial)
+    public static GerenciadorFase CriarGerenciador(Gosma gosma, string nome, float tempoPar, int movimentosPar, string proximaCena, string cenaInicial, string dica = "")
     {
         var g = new GameObject("GerenciadorFase").AddComponent<GerenciadorFase>();
         g.gosma = gosma;
@@ -192,6 +204,7 @@ public static class ConstrutorDeCena
         g.movimentosPar = movimentosPar;
         g.proximaCena = proximaCena;
         g.cenaInicial = cenaInicial;
+        g.dica = dica;
         return g;
     }
 

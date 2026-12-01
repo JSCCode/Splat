@@ -53,6 +53,7 @@ public static class SplatFases
             .Where(c => !c.path.StartsWith(PastaCenas + "/") || caminhos.Contains(c.path))
             .ToArray();
         C.DefinirInicioDoBuild(caminhos);
+        SplatMenu.ColocarMenuPrimeiro();
 
         EditorSceneManager.OpenScene(caminhos[0]);
         Debug.Log($"[Splat] {caminhos.Length} fases criadas em {PastaCenas}. A Fase 1 está aberta: aperte Play.");
@@ -106,7 +107,7 @@ public static class SplatFases
         if (f.coracoes != null)
             foreach (var c in f.coracoes) C.CriarCoracao(new Vector2(c.x, c.y));
 
-        C.CriarGerenciador(gosma, f.nome, f.tempoPar, f.movimentosPar, proximaCena, cenaInicial: "Fase1");
+        C.CriarGerenciador(gosma, f.nome, f.tempoPar, f.movimentosPar, proximaCena, cenaInicial: "Fase1", dica: f.dica);
         C.Salvar(caminho);
     }
 
@@ -126,7 +127,7 @@ public static class SplatFases
     [Serializable]
     private class FaseDef
     {
-        public string nome;
+        public string nome, dica;
         public float tempoPar;
         public int movimentosPar;
         public string chao, teto, paredes;

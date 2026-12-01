@@ -17,6 +17,7 @@ public class PlataformaQueDesmorona : MonoBehaviour
     private SpriteRenderer sr;
     private Gosma gosma;
     private Color corBase = Color.white;
+    private SpriteRenderer[] desenhos; // o bloco e o padrão por cima dele
     private float contador = -1f;
     private bool caida;
 
@@ -30,6 +31,7 @@ public class PlataformaQueDesmorona : MonoBehaviour
     {
         gosma = FindFirstObjectByType<Gosma>();
         if (sr != null) corBase = sr.color; // depois que a Superficie aplicou a cor
+        desenhos = GetComponentsInChildren<SpriteRenderer>();
     }
 
     private void Update()
@@ -48,6 +50,9 @@ public class PlataformaQueDesmorona : MonoBehaviour
             float progresso = contador / tempoAteCair;
             float a = 0.35f + 0.65f * Mathf.Abs(Mathf.Cos(contador * Mathf.Lerp(6f, 30f, progresso)));
             sr.color = new Color(corBase.r, corBase.g, corBase.b, a);
+            // Treme cada vez mais (só o desenho; o collider fica parado).
+            foreach (var d in desenhos)
+                if (d != sr) d.transform.localPosition = (Vector3)Random.insideUnitCircle * 0.05f * progresso;
         }
 
         if (contador >= tempoAteCair) StartCoroutine(Cair());
@@ -60,16 +65,17 @@ public class PlataformaQueDesmorona : MonoBehaviour
         if (gosma != null && gosma.Grudada && gosma.SuperficieAtual == col) gosma.Soltar();
 
         col.enabled = false;
-        if (sr != null) sr.enabled = false;
+        foreach (var d in desenhos) d.enabled = false;
 
         yield return new WaitForSeconds(tempoParaVoltar);
 
         col.enabled = true;
-        if (sr != null)
+        foreach (var d in desenhos)
         {
-            sr.enabled = true;
-            sr.color = corBase;
+            d.enabled = true;
+            if (d != sr) d.transform.localPosition = Vector3.zero;
         }
+        if (sr != null) sr.color = corBase;
         caida = false;
     }
 }
