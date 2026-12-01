@@ -119,273 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &101024932
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 101024933}
-  - component: {fileID: 101024935}
-  - component: {fileID: 101024938}
-  - component: {fileID: 101024937}
-  - component: {fileID: 101024934}
-  - component: {fileID: 101024939}
-  - component: {fileID: 101024940}
-  m_Layer: 0
-  m_Name: Movimento
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &101024933
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1217060942}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &101024934
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 01c23d9ce8968e8418bab577dc6287d9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GooeyMovement
-  power: 5
-  rb: {fileID: 101024935}
-  minPower: {x: -5, y: 5}
-  maxPower: {x: 15, y: 15}
---- !u!50 &101024935
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 0.8
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 0.5
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 4
---- !u!231 &101024937
-SpringJoint2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  m_Enabled: 1
-  serializedVersion: 4
-  m_EnableCollision: 0
-  m_ConnectedRigidBody: {fileID: 1217060940}
-  m_BreakForce: Infinity
-  m_BreakTorque: Infinity
-  m_BreakAction: 3
-  m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0}
-  m_ConnectedAnchor: {x: 0, y: 0}
-  m_AutoConfigureDistance: 1
-  m_Distance: 0.005
-  m_DampingRatio: 0
-  m_Frequency: 1
---- !u!58 &101024938
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
---- !u!120 &101024939
-LineRenderer:
-  serializedVersion: 3
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 0
-  m_LightProbeUsage: 0
-  m_ReflectionProbeUsage: 0
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 10306, guid: 0000000000000000f000000000000000, type: 0}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 1
-  m_MaskInteraction: 0
-  m_Positions: []
-  m_Parameters:
-    serializedVersion: 3
-    widthMultiplier: 0.7
-    widthCurve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0.020000458
-        value: 1
-        inSlope: 0.506826
-        outSlope: 0.506826
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0.14321528
-      - serializedVersion: 3
-        time: 1
-        value: 0.14444445
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    colorGradient:
-      serializedVersion: 2
-      key0: {r: 1, g: 1, b: 1, a: 1}
-      key1: {r: 1, g: 1, b: 1, a: 0}
-      key2: {r: 0, g: 0, b: 0, a: 0}
-      key3: {r: 0, g: 0, b: 0, a: 0}
-      key4: {r: 0, g: 0, b: 0, a: 0}
-      key5: {r: 0, g: 0, b: 0, a: 0}
-      key6: {r: 0, g: 0, b: 0, a: 0}
-      key7: {r: 0, g: 0, b: 0, a: 0}
-      ctime0: 0
-      ctime1: 65535
-      ctime2: 0
-      ctime3: 0
-      ctime4: 0
-      ctime5: 0
-      ctime6: 0
-      ctime7: 0
-      atime0: 0
-      atime1: 65535
-      atime2: 0
-      atime3: 0
-      atime4: 0
-      atime5: 0
-      atime6: 0
-      atime7: 0
-      m_Mode: 0
-      m_ColorSpace: 0
-      m_NumColorKeys: 2
-      m_NumAlphaKeys: 2
-    numCornerVertices: 1
-    numCapVertices: 1
-    alignment: 0
-    textureMode: 0
-    textureScale: {x: 1, y: 1}
-    shadowBias: 0.5
-    generateLightingData: 0
-  m_UseWorldSpace: 1
-  m_Loop: 0
-  m_ApplyActiveColorSpace: 1
---- !u!114 &101024940
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101024932}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f3a870fea01d140498701845a544b8e3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Trajetoria
-  lr: {fileID: 101024939}
 --- !u!1 &139870282
 GameObject:
   m_ObjectHideFlags: 0
@@ -401,13 +134,12 @@ GameObject:
   - component: {fileID: 139870290}
   - component: {fileID: 139870289}
   - component: {fileID: 139870288}
-  - component: {fileID: 139870291}
   m_Layer: 0
   m_Name: Ponto
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &139870283
 Transform:
@@ -419,7 +151,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.702, y: -0.127, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.41113558, z: 1}
+  m_LocalScale: {x: 0.5799999, y: 0.4111356, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -472,10 +204,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -486,7 +218,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!232 &139870287
 DistanceJoint2D:
   m_ObjectHideFlags: 0
@@ -525,7 +257,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32680842
+  m_Distance: 0.32680845
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &139870289
@@ -570,26 +302,6 @@ SpringJoint2D:
   m_Distance: 0.5138185
   m_DampingRatio: 0
   m_Frequency: 3
---- !u!114 &139870291
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 139870282}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &211984794
 GameObject:
   m_ObjectHideFlags: 0
@@ -691,7 +403,7 @@ Transform:
   m_GameObject: {fileID: 211984794}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -20}
+  m_LocalPosition: {x: 0.105, y: -0.104, z: -20}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -878,13 +590,12 @@ GameObject:
   - component: {fileID: 473048811}
   - component: {fileID: 473048810}
   - component: {fileID: 473048809}
-  - component: {fileID: 473048812}
   m_Layer: 0
   m_Name: Ponto6
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &473048804
 Transform:
@@ -895,8 +606,8 @@ Transform:
   m_GameObject: {fileID: 473048803}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.663, y: 0.077, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.4246586, z: 1}
+  m_LocalPosition: {x: -0.6629999, y: 0.077, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.4246586, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -949,10 +660,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -963,7 +674,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!232 &473048808
 DistanceJoint2D:
   m_ObjectHideFlags: 0
@@ -1002,7 +713,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.325678
+  m_Distance: 0.32567802
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &473048810
@@ -1044,29 +755,9 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.48080102
+  m_Distance: 0.480801
   m_DampingRatio: 0
   m_Frequency: 3
---- !u!114 &473048812
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 473048803}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1199,7 +890,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -20}
+  m_LocalPosition: {x: 0.105, y: -0.104, z: -20}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1252,13 +943,12 @@ GameObject:
   - component: {fileID: 570565088}
   - component: {fileID: 570565087}
   - component: {fileID: 570565086}
-  - component: {fileID: 570565093}
   m_Layer: 0
   m_Name: Ponto10
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!50 &570565085
 Rigidbody2D:
@@ -1272,10 +962,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.2
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1286,7 +976,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!231 &570565086
 SpringJoint2D:
   m_ObjectHideFlags: 0
@@ -1415,32 +1105,12 @@ Transform:
   m_GameObject: {fileID: 570565084}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.649, y: 0.3, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.4246586, z: 1}
+  m_LocalPosition: {x: 0.6489999, y: 0.3, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.4246586, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &570565093
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 570565084}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &590012699
 GameObject:
   m_ObjectHideFlags: 0
@@ -1633,8 +1303,8 @@ Transform:
   m_GameObject: {fileID: 590979123}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.59, y: 0.19, z: 0}
-  m_LocalScale: {x: 1.2, y: 0.7, z: 1}
+  m_LocalPosition: {x: -0.5899999, y: 0.19, z: 0}
+  m_LocalScale: {x: 1.2, y: 0.70000005, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -1797,13 +1467,12 @@ GameObject:
   - component: {fileID: 713569594}
   - component: {fileID: 713569593}
   - component: {fileID: 713569592}
-  - component: {fileID: 713569595}
   m_Layer: 0
   m_Name: Ponto4
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &713569587
 Transform:
@@ -1814,8 +1483,8 @@ Transform:
   m_GameObject: {fileID: 713569586}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.287, y: -0.663, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.43366194, z: 1}
+  m_LocalPosition: {x: -0.28699997, y: -0.6629999, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.43366197, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -1868,10 +1537,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1882,7 +1551,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!232 &713569591
 DistanceJoint2D:
   m_ObjectHideFlags: 0
@@ -1901,7 +1570,7 @@ DistanceJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.29895818
+  m_Distance: 0.2989582
   m_MaxDistanceOnly: 0
 --- !u!231 &713569592
 SpringJoint2D:
@@ -1921,7 +1590,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32934204
+  m_Distance: 0.329342
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &713569593
@@ -1942,7 +1611,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.29895818
+  m_Distance: 0.2989582
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &713569594
@@ -1963,29 +1632,9 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.5169964
+  m_Distance: 0.5169963
   m_DampingRatio: 0
   m_Frequency: 3
---- !u!114 &713569595
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 713569586}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &797902847
 GameObject:
   m_ObjectHideFlags: 0
@@ -2210,8 +1859,8 @@ Transform:
   m_GameObject: {fileID: 1016718814}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.11800136, y: 0.28067082, z: 0}
-  m_LocalScale: {x: 1.2, y: 0.7, z: 1}
+  m_LocalPosition: {x: 0.11800135, y: 0.28067082, z: 0}
+  m_LocalScale: {x: 1.2, y: 0.70000005, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -2290,13 +1939,12 @@ GameObject:
   - component: {fileID: 1020060405}
   - component: {fileID: 1020060404}
   - component: {fileID: 1020060403}
-  - component: {fileID: 1020060406}
   m_Layer: 0
   m_Name: Ponto5
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &1020060398
 Transform:
@@ -2307,8 +1955,8 @@ Transform:
   m_GameObject: {fileID: 1020060397}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.634, y: -0.363, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.4246586, z: 1}
+  m_LocalPosition: {x: -0.63399994, y: -0.363, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.4246586, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -2361,10 +2009,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2375,7 +2023,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!232 &1020060402
 DistanceJoint2D:
   m_ObjectHideFlags: 0
@@ -2394,7 +2042,7 @@ DistanceJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32934204
+  m_Distance: 0.329342
   m_MaxDistanceOnly: 0
 --- !u!231 &1020060403
 SpringJoint2D:
@@ -2435,7 +2083,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32934204
+  m_Distance: 0.329342
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1020060405
@@ -2456,29 +2104,9 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.5252885
+  m_Distance: 0.52528846
   m_DampingRatio: 0
   m_Frequency: 3
---- !u!114 &1020060406
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1020060397}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &1143903585
 GameObject:
   m_ObjectHideFlags: 0
@@ -2494,13 +2122,12 @@ GameObject:
   - component: {fileID: 1143903589}
   - component: {fileID: 1143903588}
   - component: {fileID: 1143903587}
-  - component: {fileID: 1143903594}
   m_Layer: 0
   m_Name: Ponto7
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!50 &1143903586
 Rigidbody2D:
@@ -2514,10 +2141,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2528,7 +2155,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!231 &1143903587
 SpringJoint2D:
   m_ObjectHideFlags: 0
@@ -2568,7 +2195,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.325678
+  m_Distance: 0.32567802
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1143903589
@@ -2610,7 +2237,7 @@ DistanceJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.325678
+  m_Distance: 0.32567802
   m_MaxDistanceOnly: 0
 --- !u!58 &1143903591
 CircleCollider2D:
@@ -2657,32 +2284,12 @@ Transform:
   m_GameObject: {fileID: 1143903585}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.483, y: 0.495, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.4246586, z: 1}
+  m_LocalPosition: {x: -0.48299998, y: 0.49500003, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.4246586, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1143903594
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1143903585}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &1217060938
 GameObject:
   m_ObjectHideFlags: 0
@@ -2696,6 +2303,9 @@ GameObject:
   - component: {fileID: 1217060939}
   - component: {fileID: 1217060943}
   - component: {fileID: 1217060944}
+  - component: {fileID: 1217060947}
+  - component: {fileID: 1217060946}
+  - component: {fileID: 1217060945}
   m_Layer: 0
   m_Name: Gooey
   m_TagString: Player
@@ -2737,8 +2347,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Offset: {x: 0, y: -0.15837213}
+  m_Radius: 0.34288454
 --- !u!50 &1217060940
 Rigidbody2D:
   serializedVersion: 5
@@ -2751,10 +2361,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2775,7 +2385,7 @@ Transform:
   m_GameObject: {fileID: 1217060938}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.105, y: -0.104, z: 0}
   m_LocalScale: {x: 0.72042406, y: 0.71470755, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2792,7 +2402,6 @@ Transform:
   - {fileID: 1824132558}
   - {fileID: 1016718815}
   - {fileID: 590979124}
-  - {fileID: 101024933}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1217060943
@@ -2847,9 +2456,153 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   detectionRadius: 0.2
-  adhesionForce: 500
-  velocityDamping: 0.85
-  releaseKey: 32
+--- !u!114 &1217060945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217060938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01c23d9ce8968e8418bab577dc6287d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GooeyMovement
+  power: 3
+  rb: {fileID: 1217060940}
+  minPower: {x: -5, y: -5}
+  maxPower: {x: 10, y: 10}
+  wallGrab: {fileID: 0}
+--- !u!114 &1217060946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217060938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3a870fea01d140498701845a544b8e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trajetoria
+  lr: {fileID: 1217060947}
+--- !u!120 &1217060947
+LineRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217060938}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 10306, guid: 0000000000000000f000000000000000, type: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1
+  m_MaskInteraction: 0
+  m_Positions: []
+  m_Parameters:
+    serializedVersion: 3
+    widthMultiplier: 0.7
+    widthCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0.020000458
+        value: 1
+        inSlope: 0.506826
+        outSlope: 0.506826
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.14321528
+      - serializedVersion: 3
+        time: 1
+        value: 0.14444445
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    colorGradient:
+      serializedVersion: 2
+      key0: {r: 1, g: 1, b: 1, a: 1}
+      key1: {r: 1, g: 1, b: 1, a: 0}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+    numCornerVertices: 1
+    numCapVertices: 1
+    alignment: 0
+    textureMode: 0
+    textureScale: {x: 1, y: 1}
+    shadowBias: 0.5
+    generateLightingData: 0
+  m_UseWorldSpace: 1
+  m_Loop: 0
+  m_ApplyActiveColorSpace: 1
 --- !u!1 &1398152007
 GameObject:
   m_ObjectHideFlags: 0
@@ -2865,13 +2618,12 @@ GameObject:
   - component: {fileID: 1398152015}
   - component: {fileID: 1398152014}
   - component: {fileID: 1398152013}
-  - component: {fileID: 1398152016}
   m_Layer: 0
   m_Name: Ponto2
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &1398152008
 Transform:
@@ -2882,8 +2634,8 @@ Transform:
   m_GameObject: {fileID: 1398152007}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.484, y: -0.528, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.41565526, z: 1}
+  m_LocalPosition: {x: 0.48399997, y: -0.528, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.4156553, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -2936,10 +2688,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -2950,7 +2702,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!232 &1398152012
 DistanceJoint2D:
   m_ObjectHideFlags: 0
@@ -2969,7 +2721,7 @@ DistanceJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32680842
+  m_Distance: 0.32680845
   m_MaxDistanceOnly: 0
 --- !u!231 &1398152013
 SpringJoint2D:
@@ -2989,7 +2741,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.2904703
+  m_Distance: 0.29047033
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1398152014
@@ -3010,7 +2762,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32680842
+  m_Distance: 0.32680845
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1398152015
@@ -3034,26 +2786,6 @@ SpringJoint2D:
   m_Distance: 0.51379585
   m_DampingRatio: 0
   m_Frequency: 3
---- !u!114 &1398152016
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1398152007}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &1591622465
 GameObject:
   m_ObjectHideFlags: 0
@@ -3069,13 +2801,12 @@ GameObject:
   - component: {fileID: 1591622473}
   - component: {fileID: 1591622472}
   - component: {fileID: 1591622471}
-  - component: {fileID: 1591622474}
   m_Layer: 0
   m_Name: Ponto3
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!4 &1591622466
 Transform:
@@ -3086,8 +2817,8 @@ Transform:
   m_GameObject: {fileID: 1591622465}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.125, y: -0.713, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.43816364, z: 1}
+  m_LocalPosition: {x: 0.125, y: -0.7130002, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.43816367, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -3140,10 +2871,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3154,7 +2885,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!232 &1591622470
 DistanceJoint2D:
   m_ObjectHideFlags: 0
@@ -3173,7 +2904,7 @@ DistanceJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.2904703
+  m_Distance: 0.29047033
   m_MaxDistanceOnly: 0
 --- !u!231 &1591622471
 SpringJoint2D:
@@ -3193,7 +2924,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.29895818
+  m_Distance: 0.2989582
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1591622472
@@ -3214,7 +2945,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.2904703
+  m_Distance: 0.29047033
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1591622473
@@ -3235,29 +2966,9 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.51748234
+  m_Distance: 0.5174825
   m_DampingRatio: 0
   m_Frequency: 3
---- !u!114 &1591622474
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1591622465}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &1824132557
 GameObject:
   m_ObjectHideFlags: 0
@@ -3285,8 +2996,8 @@ Transform:
   m_GameObject: {fileID: 1824132557}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.24379943, y: 0.16132917, z: 0}
-  m_LocalScale: {x: 1.2265508, y: 1.0604403, z: 1}
+  m_LocalPosition: {x: -0.24379942, y: 0.16132917, z: 0}
+  m_LocalScale: {x: 1.2265508, y: 1.0604404, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
@@ -3490,13 +3201,12 @@ GameObject:
   - component: {fileID: 1905197945}
   - component: {fileID: 1905197944}
   - component: {fileID: 1905197943}
-  - component: {fileID: 1905197950}
   m_Layer: 0
   m_Name: Ponto9
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!50 &1905197942
 Rigidbody2D:
@@ -3510,10 +3220,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3524,7 +3234,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!231 &1905197943
 SpringJoint2D:
   m_ObjectHideFlags: 0
@@ -3564,7 +3274,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32093287
+  m_Distance: 0.3209329
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1905197945
@@ -3606,7 +3316,7 @@ DistanceJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32093287
+  m_Distance: 0.3209329
   m_MaxDistanceOnly: 0
 --- !u!58 &1905197947
 CircleCollider2D:
@@ -3654,31 +3364,11 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.346, y: 0.644, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.4246586, z: 1}
+  m_LocalScale: {x: 0.5799999, y: 0.4246586, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1905197950
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1905197941}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1 &1915296898
 GameObject:
   m_ObjectHideFlags: 0
@@ -3727,13 +3417,12 @@ GameObject:
   - component: {fileID: 1933737360}
   - component: {fileID: 1933737359}
   - component: {fileID: 1933737358}
-  - component: {fileID: 1933737365}
   m_Layer: 0
   m_Name: Ponto8
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 2147483647
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!50 &1933737357
 Rigidbody2D:
@@ -3747,10 +3436,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.8
+  m_Mass: 0.6
   m_LinearDamping: 0
   m_AngularDamping: 0.8
-  m_GravityScale: 0.5
+  m_GravityScale: 0.3
   m_Material: {fileID: 6200000, guid: 1df36a5444a89bd40a125fa96437c521, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -3761,7 +3450,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!231 &1933737358
 SpringJoint2D:
   m_ObjectHideFlags: 0
@@ -3780,7 +3469,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.32093287
+  m_Distance: 0.3209329
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!231 &1933737359
@@ -3822,7 +3511,7 @@ SpringJoint2D:
   m_Anchor: {x: 0, y: 0}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 1
-  m_Distance: 0.50505304
+  m_Distance: 0.5050531
   m_DampingRatio: 0
   m_Frequency: 3
 --- !u!232 &1933737361
@@ -3890,32 +3579,12 @@ Transform:
   m_GameObject: {fileID: 1933737356}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.096, y: 0.7, z: 0}
-  m_LocalScale: {x: 0.58, y: 0.4246586, z: 1}
+  m_LocalPosition: {x: -0.09599999, y: 0.70000005, z: 0}
+  m_LocalScale: {x: 0.5799999, y: 0.4246586, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1217060942}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1933737365
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1933737356}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0ff6de2c5e278ea49988bf1ca188d11d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GrudaParede
-  bodies: []
-  wallLayer:
-    serializedVersion: 2
-    m_Bits: 0
-  detectionRadius: 0.2
-  adhesionForce: 30
-  velocityDamping: 0.85
-  releaseKey: 32
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
