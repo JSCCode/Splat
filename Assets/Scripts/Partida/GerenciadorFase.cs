@@ -107,6 +107,14 @@ public class GerenciadorFase : MonoBehaviour
         TerminarPartida(false, "Suas vidas acabaram.");
     }
 
+    /// <summary>Chamado pelo Coracao: +1 vida.</summary>
+    public void ColetarCoracao()
+    {
+        if (Encerrada) return;
+        Partida.GanharVida();
+        hud.MostrarMensagem("+1 vida!", 1.2f);
+    }
+
     // ---------- Fim da fase ----------
 
     /// <summary>Chamado pela Chegada quando a gosma alcança o fim da fase.</summary>

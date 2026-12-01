@@ -3,11 +3,11 @@ using UnityEngine;
 
 /// <summary>
 /// Estado da campanha inteira, que sobrevive à troca de cenas:
-/// vidas (3 para a campanha toda) e pontuação acumulada.
+/// vidas (6 para a campanha toda, mais os corações) e pontuação acumulada.
 /// </summary>
 public static class Partida
 {
-    public const int VidasIniciais = 3;
+    public const int VidasIniciais = 6;
 
     public static int Vidas { get; private set; } = VidasIniciais;
     public static int Pontuacao { get; private set; }
@@ -25,6 +25,8 @@ public static class Partida
     }
 
     public static void PerderVida() => Vidas = Mathf.Max(0, Vidas - 1);
+
+    public static void GanharVida() => Vidas++;
 
     public static void SomarPontos(int pontos) => Pontuacao += Mathf.Max(0, pontos);
 

@@ -1,0 +1,301 @@
+{
+  "_leia": "Fases da campanha. Lido pelo menu Splat > Criar fases e pelo simulador Ferramentas/simular_fases.py. Coordenadas: tela de x -17,7 a 17,7 e y -10 a 10. Plataformas tem altura 0,6: a gosma grudada em cima fica em y = centro + 0,8. 'rota' e so para o simulador (pontos onde a gosma esta grudada e o alvo do proximo salto).",
+  "fases": [
+    {
+      "nome": "Fase 1",
+      "ensina": "Verde gruda, cinza nao, o buraco mata.",
+      "tempoPar": 25, "movimentosPar": 4,
+      "chao": "", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -5.2 },
+      "chegada": { "x": 14.5, "y": 6.0 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -6, "w": 4, "h": 0.6 },
+        { "nome": "A", "tipo": "Normal", "x": -7, "y": -4, "w": 3, "h": 0.6 },
+        { "nome": "B", "tipo": "Normal", "x": 0, "y": -1, "w": 3, "h": 0.6 },
+        { "nome": "Pilar de Metal", "tipo": "Liso", "x": 3.5, "y": -4, "w": 1, "h": 10 },
+        { "nome": "C", "tipo": "Normal", "x": 8, "y": 1, "w": 3, "h": 0.6 },
+        { "nome": "D", "tipo": "Normal", "x": 14.5, "y": 5, "w": 3, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -5.2], "alvo": "A" },
+        { "de": [-7, -3.2], "alvo": "B" },
+        { "de": [0, -0.2], "alvo": "C" },
+        { "de": [8, 1.8], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-14.5, -5.2], "alvo": "B" },
+        { "de": [-7, -3.2], "alvo": "C" },
+        { "de": [0, -0.2], "alvo": "chegada" }
+      ]
+    },
+    {
+      "nome": "Fase 2",
+      "ensina": "Espinhos matam: planejar o arco por baixo e por cima deles.",
+      "tempoPar": 35, "movimentosPar": 4,
+      "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -5.2 },
+      "chegada": { "x": 14, "y": 1.0 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -6, "w": 4, "h": 0.6 },
+        { "nome": "A", "tipo": "Normal", "x": -8, "y": -2, "w": 2.5, "h": 0.6 },
+        { "nome": "Espinho Pendurado", "tipo": "Espinho", "x": -4, "y": 4.5, "w": 0.8, "h": 9 },
+        { "nome": "B", "tipo": "Normal", "x": 0, "y": -3, "w": 2.5, "h": 0.6 },
+        { "nome": "Espinho Flutuante", "tipo": "Espinho", "x": 4, "y": 4, "w": 4, "h": 0.5 },
+        { "nome": "C", "tipo": "Normal", "x": 7, "y": 1, "w": 2.5, "h": 0.6 },
+        { "nome": "D", "tipo": "Normal", "x": 14, "y": 0, "w": 2.5, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -5.2], "alvo": "A" },
+        { "de": [-8, -1.2], "alvo": "B" },
+        { "de": [0, -2.2], "alvo": "C" },
+        { "de": [7, 1.8], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-8, -1.2], "alvo": "C" },
+        { "de": [0, -2.2], "alvo": "chegada" }
+      ]
+    },
+    {
+      "nome": "Fase 3",
+      "ensina": "Plataformas roxas levam a gosma junto. Coracao: caminho por baixo, perto do buraco.",
+      "tempoPar": 35, "movimentosPar": 4,
+      "chao": "", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -15, "y": -4.2 },
+      "chegada": { "x": 15, "y": 6 },
+      "coracoes": [ { "x": 10, "y": -2 } ],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -15, "y": -5, "w": 3, "h": 0.6 },
+        { "nome": "Roxa Horizontal", "tipo": "Movel", "x": -9, "y": -3, "w": 3, "h": 0.6, "dx": 5, "periodo": 5 },
+        { "nome": "Elevador", "tipo": "Movel", "x": 0.5, "y": -3, "w": 2, "h": 0.6, "dy": 8, "periodo": 5 },
+        { "nome": "Muro de Metal", "tipo": "Liso", "x": 3, "y": -1, "w": 1, "h": 16 },
+        { "nome": "Topo do Muro", "tipo": "Espinho", "x": 3, "y": 7.15, "w": 1.2, "h": 0.3 },
+        { "nome": "C", "tipo": "Normal", "x": 7.5, "y": 2, "w": 3, "h": 0.6 },
+        { "nome": "Roxa de Baixo", "tipo": "Movel", "x": 11, "y": -6, "w": 2, "h": 0.6, "dx": 4, "periodo": 4 },
+        { "nome": "Parede Verde", "tipo": "Normal", "x": 16.6, "y": 0, "w": 0.4, "h": 4 }
+      ],
+      "rota": [
+        { "de": [-15, -4.2], "alvo": "Roxa Horizontal" },
+        { "de": [-4, -2.2], "alvo": "Elevador" },
+        { "de": [0.5, 5.8], "alvo": "C" },
+        { "de": [7.5, 2.8], "alvo": "chegada" },
+        { "de": [7.5, 2.8], "alvo": "coracao" },
+        { "de": [7.5, 2.8], "alvo": "Roxa de Baixo" },
+        { "de": [15, -5.2], "alvo": "Parede Verde" },
+        { "de": [15.9, 0], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-15, -4.2], "alvo": "Elevador" },
+        { "de": [-4, -2.2], "alvo": "C" }
+      ]
+    },
+    {
+      "nome": "Fase 4",
+      "ensina": "Laranja cai 2 s depois de grudar: nao da para parar.",
+      "tempoPar": 25, "movimentosPar": 4,
+      "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -4.2 },
+      "chegada": { "x": 15, "y": 2.5 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -5, "w": 4, "h": 0.6 },
+        { "nome": "Laranja 1", "tipo": "Desmorona", "x": -8.5, "y": -4, "w": 2.5, "h": 0.6 },
+        { "nome": "Laranja 2", "tipo": "Desmorona", "x": -0.5, "y": -1.5, "w": 2, "h": 0.6 },
+        { "nome": "Laranja 3", "tipo": "Desmorona", "x": 6.5, "y": -1, "w": 2.5, "h": 0.6 },
+        { "nome": "Teto de Espinhos", "tipo": "Espinho", "x": 2.5, "y": 4.5, "w": 16, "h": 0.5 },
+        { "nome": "Final", "tipo": "Normal", "x": 15, "y": 1.5, "w": 2.5, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -4.2], "alvo": "Laranja 1" },
+        { "de": [-8.5, -3.2], "alvo": "Laranja 2" },
+        { "de": [-0.5, -0.7], "alvo": "Laranja 3" },
+        { "de": [6.5, -0.2], "alvo": "Final" }
+      ],
+      "impossivel": [
+        { "de": [-14.5, -4.2], "alvo": "Laranja 2" },
+        { "de": [-8.5, -3.2], "alvo": "Laranja 3" },
+        { "de": [-0.5, -0.7], "alvo": "Final" }
+      ]
+    },
+    {
+      "nome": "Fase 5",
+      "ensina": "Gelo nao gruda e nao freia: lancar reto pelo tunel e deslizar ate a parede verde.",
+      "tempoPar": 25, "movimentosPar": 3,
+      "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -2.2 },
+      "chegada": { "x": 13, "y": 5.0 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -3, "w": 4, "h": 0.6 },
+        { "nome": "Piso de Gelo", "tipo": "Gelo", "x": -3, "y": -3, "w": 19, "h": 0.6 },
+        { "nome": "Teto do Tunel", "tipo": "Liso", "x": -3, "y": 0, "w": 16, "h": 1 },
+        { "nome": "Espinhos sobre o Tunel", "tipo": "Espinho", "x": -3, "y": 0.65, "w": 16, "h": 0.3 },
+        { "nome": "Espinhos do Tunel", "tipo": "Espinho", "x": -3, "y": -1.0, "w": 8, "h": 0.4 },
+        { "nome": "Parede Verde", "tipo": "Normal", "x": 7.3, "y": -2, "w": 0.8, "h": 3 },
+        { "nome": "Final", "tipo": "Normal", "x": 13, "y": 4, "w": 3, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -2.2], "alvo": "Parede Verde" },
+        { "de": [7.3, -0.2], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-14.5, -2.2], "alvo": "Final" }
+      ]
+    },
+    {
+      "nome": "Fase 6",
+      "ensina": "Amarelo devolve a gosma: cair com forca no trampolim para subir mais alto que o pulo. Coracao: descer pela direita e voltar de elevador.",
+      "tempoPar": 30, "movimentosPar": 4,
+      "chao": "", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": 0.8 },
+      "chegada": { "x": 14.5, "y": 7 },
+      "coracoes": [ { "x": 11, "y": -2.5 } ],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": 0, "w": 4, "h": 0.6 },
+        { "nome": "A", "tipo": "Normal", "x": -10, "y": 4, "w": 2.5, "h": 0.6 },
+        { "nome": "Trampolim", "tipo": "Elastica", "x": -3, "y": -7, "w": 5, "h": 0.6, "quique": 1.2 },
+        { "nome": "Muro de Metal", "tipo": "Liso", "x": 2, "y": -2, "w": 1, "h": 14 },
+        { "nome": "Topo do Muro", "tipo": "Espinho", "x": 2, "y": 5.15, "w": 1.2, "h": 0.3 },
+        { "nome": "B", "tipo": "Normal", "x": 8.5, "y": 3, "w": 2.5, "h": 0.6 },
+        { "nome": "Degrau", "tipo": "Normal", "x": 11, "y": -6, "w": 1.5, "h": 0.6 },
+        { "nome": "Elevador", "tipo": "Movel", "x": 14.5, "y": -5, "w": 2, "h": 0.6, "dy": 8, "periodo": 4 }
+      ],
+      "rota": [
+        { "de": [-14.5, 0.8], "alvo": "A" },
+        { "de": [-10, 4.8], "alvo": "B" },
+        { "de": [8.5, 3.8], "alvo": "chegada" },
+        { "de": [8.5, 3.8], "alvo": "coracao" },
+        { "de": [8.5, 3.8], "alvo": "Degrau" },
+        { "de": [11, -5.2], "alvo": "Elevador" },
+        { "de": [14.5, 3.8], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-10, 4.8], "alvo": "B", "semElastica": true }
+      ]
+    },
+    {
+      "nome": "Fase 7",
+      "ensina": "Vento empurra a gosma em voo: subir alem do pulo e atravessar longe.",
+      "tempoPar": 30, "movimentosPar": 4,
+      "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -5.2 },
+      "chegada": { "x": 15, "y": 6.0 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -6, "w": 4, "h": 0.6 },
+        { "nome": "Vento para Cima", "tipo": "Vento", "x": -9, "y": -1.5, "w": 3.5, "h": 15, "forca": 50 },
+        { "nome": "A (no teto)", "tipo": "Normal", "x": -9, "y": 8.3, "w": 3, "h": 0.6 },
+        { "nome": "B", "tipo": "Normal", "x": -1, "y": 3, "w": 2.5, "h": 0.6 },
+        { "nome": "Vento para a Direita", "tipo": "Vento", "x": 7, "y": 5, "w": 6, "h": 10, "rot": -90, "forca": 25 },
+        { "nome": "C", "tipo": "Normal", "x": 15, "y": 5, "w": 2.5, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -5.2], "alvo": "A (no teto)" },
+        { "de": [-9, 7.5], "alvo": "B" },
+        { "de": [-1, 3.8], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-14.5, -5.2], "alvo": "A (no teto)", "semVento": true },
+        { "de": [-1, 3.8], "alvo": "chegada", "semVento": true }
+      ]
+    },
+    {
+      "nome": "Fase 8",
+      "ensina": "Espinhos que giram e sobem e descem: esperar a hora certa.",
+      "tempoPar": 30, "movimentosPar": 4,
+      "chao": "", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -2.2 },
+      "chegada": { "x": 15.5, "y": 4.0 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -3, "w": 4, "h": 0.6 },
+        { "nome": "A", "tipo": "Normal", "x": -8, "y": -1, "w": 2.5, "h": 0.6 },
+        { "nome": "Barra Giratoria 1", "tipo": "Girador", "x": -3.5, "y": 1, "w": 6, "h": 0.5, "graus": 80 },
+        { "nome": "B", "tipo": "Normal", "x": 1, "y": -2, "w": 2.5, "h": 0.6 },
+        { "nome": "Espinho Sobe e Desce", "tipo": "Espinho", "x": 5.5, "y": -6, "w": 1, "h": 4, "dy": 9, "periodo": 3 },
+        { "nome": "C", "tipo": "Normal", "x": 10, "y": 0, "w": 2.5, "h": 0.6 },
+        { "nome": "Barra Giratoria 2", "tipo": "Girador", "x": 12.8, "y": 6, "w": 5, "h": 0.5, "graus": -100 },
+        { "nome": "D", "tipo": "Normal", "x": 15.5, "y": 3, "w": 2, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -2.2], "alvo": "A" },
+        { "de": [-8, -0.2], "alvo": "B" },
+        { "de": [1, -1.2], "alvo": "C" },
+        { "de": [10, 0.8], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [-8, -0.2], "alvo": "C" },
+        { "de": [1, -1.2], "alvo": "chegada" }
+      ]
+    },
+    {
+      "nome": "Fase 9",
+      "ensina": "Revisao: laranja, roxo e gelo juntos. Coracao: mergulho perto dos espinhos.",
+      "tempoPar": 40, "movimentosPar": 6,
+      "chao": "Espinho", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -14.5, "y": -4.2 },
+      "chegada": { "x": 15, "y": 6.0 },
+      "coracoes": [ { "x": -4, "y": -4.5 } ],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -14.5, "y": -5, "w": 4, "h": 0.6 },
+        { "nome": "Laranja 1", "tipo": "Desmorona", "x": -9, "y": -2, "w": 2.5, "h": 0.6 },
+        { "nome": "Roxa", "tipo": "Movel", "x": -3, "y": 1, "w": 3, "h": 0.6, "dx": 5, "periodo": 4 },
+        { "nome": "Rampa de Gelo", "tipo": "Gelo", "x": 6, "y": -2, "w": 6, "h": 0.6, "rot": -15 },
+        { "nome": "Telhado", "tipo": "Liso", "x": 6.75, "y": 0.5, "w": 4.5, "h": 0.6 },
+        { "nome": "Espinhos do Telhado", "tipo": "Espinho", "x": 6.75, "y": 0.95, "w": 4.5, "h": 0.3 },
+        { "nome": "Parede Verde", "tipo": "Normal", "x": 9.4, "y": -3.5, "w": 0.8, "h": 3 },
+        { "nome": "Laranja 2", "tipo": "Desmorona", "x": 12.5, "y": 1, "w": 2, "h": 0.6 },
+        { "nome": "Final", "tipo": "Normal", "x": 15, "y": 5, "w": 2.5, "h": 0.6 },
+        { "nome": "Degrau", "tipo": "Normal", "x": 0, "y": -7, "w": 1.5, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-14.5, -4.2], "alvo": "Laranja 1" },
+        { "de": [-9, -1.2], "alvo": "Roxa" },
+        { "de": [2, 1.8], "alvo": "Parede Verde" },
+        { "de": [9.4, -1.2], "alvo": "Laranja 2" },
+        { "de": [12.5, 1.8], "alvo": "Final" },
+        { "de": [-9, -1.2], "alvo": "coracao" },
+        { "de": [-9, -1.2], "alvo": "Degrau" },
+        { "de": [0, -6.2], "alvo": "Parede Verde" }
+      ],
+      "impossivel": [
+        { "de": [-14.5, -4.2], "alvo": "Roxa" },
+        { "de": [9.4, -1.2], "alvo": "chegada" }
+      ]
+    },
+    {
+      "nome": "Fase 10",
+      "ensina": "Final: vento, laranja no teto, barra giratoria, elevador, trampolim e gelo.",
+      "tempoPar": 45, "movimentosPar": 6,
+      "chao": "", "teto": "Liso", "paredes": "Liso",
+      "inicio": { "x": -15, "y": -5.2 },
+      "chegada": { "x": 15.5, "y": -4.0 },
+      "coracoes": [],
+      "blocos": [
+        { "nome": "Inicio", "tipo": "Normal", "x": -15, "y": -6, "w": 3, "h": 0.6 },
+        { "nome": "Vento", "tipo": "Vento", "x": -10, "y": -1.5, "w": 3.5, "h": 15, "forca": 50 },
+        { "nome": "Laranja no Teto", "tipo": "Desmorona", "x": -10, "y": 8.3, "w": 3, "h": 0.6 },
+        { "nome": "Espinhos do Teto", "tipo": "Espinho", "x": 8, "y": 8.8, "w": 14, "h": 0.4 },
+        { "nome": "Barra Giratoria", "tipo": "Girador", "x": -4.5, "y": 4, "w": 6, "h": 0.5, "graus": 90 },
+        { "nome": "Elevador", "tipo": "Movel", "x": 0, "y": -4, "w": 2.5, "h": 0.6, "dy": 4, "periodo": 4 },
+        { "nome": "Trampolim", "tipo": "Elastica", "x": 5, "y": -8, "w": 5, "h": 0.6, "quique": 1.2 },
+        { "nome": "Muro de Metal", "tipo": "Liso", "x": 10, "y": -2, "w": 1, "h": 14 },
+        { "nome": "Topo do Muro", "tipo": "Espinho", "x": 10, "y": 5.15, "w": 1.2, "h": 0.3 },
+        { "nome": "Rampa de Gelo", "tipo": "Gelo", "x": 13.5, "y": 4, "w": 4, "h": 0.6, "rot": -20 },
+        { "nome": "Parede Verde", "tipo": "Normal", "x": 16.3, "y": 2.5, "w": 0.8, "h": 3 },
+        { "nome": "Base da Chegada", "tipo": "Normal", "x": 15.5, "y": -5, "w": 2.5, "h": 0.6 }
+      ],
+      "rota": [
+        { "de": [-15, -5.2], "alvo": "Laranja no Teto" },
+        { "de": [-10, 7.5], "alvo": "Elevador" },
+        { "de": [0, 0.8], "alvo": "Parede Verde" },
+        { "de": [15.4, 2.5], "alvo": "chegada" }
+      ],
+      "impossivel": [
+        { "de": [0, 0.8], "alvo": "Parede Verde", "semElastica": true },
+        { "de": [-10, 7.5], "alvo": "Parede Verde" }
+      ]
+    }
+  ]
+}
