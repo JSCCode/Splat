@@ -88,6 +88,25 @@ public static class SplatCenaTeste
         visual.gosma = gosma;
         visual.lancador = lancador;
 
+        // Chegada (fim da fase): círculo branco perto da parede direita
+        var chegadaGo = new GameObject("Chegada");
+        chegadaGo.transform.position = new Vector3(14.5f, 5f, 0f);
+        chegadaGo.transform.localScale = Vector3.one * 1.4f;
+        var srChegada = chegadaGo.AddComponent<SpriteRenderer>();
+        srChegada.sprite = circulo;
+        srChegada.color = Color.white;
+        srChegada.sortingOrder = 5;
+        if (materialSprite != null) srChegada.sharedMaterial = materialSprite;
+        chegadaGo.AddComponent<CircleCollider2D>().isTrigger = true;
+        chegadaGo.AddComponent<Chegada>();
+
+        // Gerenciador da fase (vidas, tempo, pontos, pause, HUD)
+        var gerenciador = new GameObject("GerenciadorFase").AddComponent<GerenciadorFase>();
+        gerenciador.nomeDaFase = "Sala de teste";
+        gerenciador.tempoPar = 30f;
+        gerenciador.movimentosPar = 5;
+        gerenciador.gosma = gosma;
+
         EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene(), CaminhoCena);
         AdicionarAoBuild(CaminhoCena);
         Selection.activeGameObject = gosmaGo;
