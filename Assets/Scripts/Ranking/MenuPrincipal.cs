@@ -30,10 +30,7 @@ public class MenuPrincipal : MonoBehaviour
         MostrarInicial();
 
         // Adianta o login do ranking em segundo plano (erros aparecem só ao abrir o ranking).
-        _ = ServicoRanking.GarantirLogin().ContinueWith(t =>
-        {
-            if (t.IsFaulted) Debug.LogWarning("[Ranking] " + t.Exception?.GetBaseException().Message);
-        });
+        EmSegundoPlano(ServicoRanking.GarantirLogin());
     }
 
     private void Update()
@@ -56,6 +53,14 @@ public class MenuPrincipal : MonoBehaviour
             mascote.localScale = new Vector3(1f + achata, 1f - achata * 0.8f, 1f);
             sombraMascote.localScale = new Vector3(1.1f - altura * 0.5f, 1f, 1f);
         }
+    }
+
+    /// <summary>Roda uma tarefa do ranking sem travar o menu; erros vão só para o log.
+    /// (await em vez de ContinueWith: no navegador não há threads.)</summary>
+    private static async void EmSegundoPlano(System.Threading.Tasks.Task tarefa)
+    {
+        try { await tarefa; }
+        catch (Exception e) { Debug.LogWarning("[Ranking] " + e.GetBaseException().Message); }
     }
 
     // ---------- Ações ----------
@@ -81,10 +86,7 @@ public class MenuPrincipal : MonoBehaviour
             return;
         }
         Jogador.Nome = nome;
-        _ = ServicoRanking.EnviarNome().ContinueWith(t =>
-        {
-            if (t.IsFaulted) Debug.LogWarning("[Ranking] " + t.Exception?.GetBaseException().Message);
-        });
+        EmSegundoPlano(ServicoRanking.EnviarNome());
 
         if (jogarDepoisDoNome) Jogar();
         else MostrarInicial();
