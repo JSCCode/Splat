@@ -2,6 +2,8 @@
 
 Jogo casual 2D feito em Unity para navegador (WebGL) e celular, com ranking global online.
 
+**Jogar agora:** https://joaosplat.itch.io/splat
+
 Você é uma gosma: **puxe para trás e solte** para se lançar. A gosma gruda onde bate e só pode ser lançada de novo quando está grudada. Atravesse as 10 fases até o portal dourado gastando poucas vidas, pouco tempo e poucos lançamentos.
 
 ## Como jogar
